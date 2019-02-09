@@ -55,3 +55,8 @@ This class handles the TCP connection with the base station and executes the rec
         # Replace IN2 with the number of the pin connected to IN2 on the motor controller
 
         master.run() # starts the code
+## Versions
+1.0 - Basic functionality added  
+1.1 - Added command line arguments
+## Other Info
+It has never been tested all together, so it most likely doesn't work. The non-socket part of masterMotorControl, the motor class, and the command line arguments have been tested.
