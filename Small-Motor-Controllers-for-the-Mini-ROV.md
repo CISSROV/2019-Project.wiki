@@ -1,5 +1,5 @@
 ## Intro
-Each segment of the motor controllers can control two DC motors, and each segment is completely separate from the rest. Each segment requires a positive and ground power connector for 5V, and features two inputs and outputs per motor. They can only take a max current of 1A (uncertain, please verify).
+Each segment of the motor controllers can control two DC motors, and is completely separate from other segments. Each segment requires a positive and ground power connector for 5V, and features two inputs and outputs per motor. They can only take a max current of 1A (uncertain, please verify).
 ## Connections
 The power connectors are marked + and - and are found in the corner of a segment. These connect to 5V.  
   
