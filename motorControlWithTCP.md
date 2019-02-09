@@ -44,7 +44,7 @@ This class handles the TCP connection with the base station and executes the rec
  * cleanup(self)  
     Internal method. Do not call it.  
     Cleans up the sockets and GPIO pins, and calls the cleanup() method of each motor object it has. This method is called in the finally clause in run(), so that it runs when _run() crashes or receives a KeyboardInterrupt.
-## usage of the code
+## Code Usage Example
     if __name__ == '__main__':
         master = masterMotorControl() # setup
 
