@@ -1,7 +1,11 @@
 ## Intro
 [Link to python file](../blob/master/code/mini-rov/motorControlWithTCP.py)  
 This python code is meant to be run on Raspberry Pis to control DC motors via the [[small motor controllers|Small-Motor-Controllers-for-the-Mini-ROV]]. It creates a server socket, to which the Raspberry Pi on the base station can connect to. Then, the base station can send it commands using the connection, and the code should then act out the received instructions by changing the GPIO pins connected to the motor controllers. Note that the code only handles a single connection, and thus after the first connection is established, it will not accept any more.  
-Once this code is running, us a KeyboardInterrupt to stop it (^C).
+Once this code is running, us a KeyboardInterrupt to stop it (^C) on either the server side or client side. If the connection is lost, the program will cleanup all GPIO related setup and close all sockets.
+## Features
+Thorough checks (should) ensure that fragmented json files or illegal arguments do not crash the program. 
+In case of a exception in the main loop, a cleanup method is called.
+
 ## Command Line Arguments
 When run from the command line, the code can be given three arguments, --help, --verbose, and -p followed by a number.  
 --help prints out the line:
@@ -58,5 +62,6 @@ This class handles the TCP connection with the base station and executes the rec
 ## Versions
 1.0 - Basic functionality added  
 1.1 - Added command line arguments
+1.2 - Tested the code and debugged it
 ## Other Info
-It has never been tested all together, so it most likely doesn't work. The non-socket part of masterMotorControl, the motor class, and the command line arguments have been tested.
+It has been tested all together on a Raspberry Pi 3.
