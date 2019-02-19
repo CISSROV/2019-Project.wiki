@@ -1,6 +1,7 @@
 ### Electronics
 * [[Mini Motor Controllers|Small-Motor-Controllers-for-the-Mini-ROV]]
-  
+* [[Pi Zero Camera|Pi-Zero-Camera]]  
+
 ### 3D Models
   
   
