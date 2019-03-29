@@ -9,4 +9,5 @@
  * [[motorControlWithTCP.py|Motor-Control-With-TCP]]  
  * [[Motor Control Protocol|Motor-Control-Protocol]]
  * [[Notes regarding Apache|Notes-regarding-Apache]]
- * [[temperature.py|temperature.py]]
+ * cgi-bin
+    * [[temperature.py|temperature.py]]
