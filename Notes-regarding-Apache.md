@@ -5,9 +5,6 @@
 `/var/www/html`  
 `/usr/lib/cgi-bin` -> moved to `/var/www/cgi-bin` because of permission errors
   
-## Welp
-- 403 Forbidden -> fix this
-  
 ## Config `apache2.conf`
 `AddHandler cgi-script .cgi .py` -> Add this to the \<Directory /\> thing  
 `LoadModule cgid_module modules/mod_cgid.so` -> Add this also  
@@ -29,4 +26,10 @@ Also needs to be added to the config file:
  
 ## On mods
 Copy all `cgi.\*`, `cgid.\*` from mods-available to mods-enabled  
-Remeber to do `sudo chmod a+rwx` on the files 
+Remeber to do `sudo chmod a+rx` on the files 
+
+## Data Feed Page
+A python program reads sensor data and writes it to a json every minute.  
+`dataSheet.html` calls `dataGetter.js` which GET requests the json and places it into the table of `dataSheet.html`.
+`dataSheet.html` and `dataGetter.js` should be in `/var/www/html`.  
+The python program will be in `/var/www/scripts`.
