@@ -4,8 +4,8 @@ Please write down notes and info about parts and electronics here as a reference
 
 ### MATE-ROV plan  
 Software
-* Allow dynamic webpages on raspi
-* Make a data webpage with maybe a graph
+* Allow dynamic webpages on raspi (complete)
+* Make a data webpage with maybe a graph (in progress)
 * Artificial Horizon
 
 Hardware
