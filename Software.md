@@ -7,6 +7,7 @@
 * Artificial Horizon
 * Keep good notes and documentation
 * Data Sheet Web Page (90% complete)
+* Add support for gyroscope data to dataCollection.py and Data Sheet Web Page
 * umm...
   
 ### How to boot the ROV
