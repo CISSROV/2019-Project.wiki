@@ -11,3 +11,6 @@ All three pieces of code are currently only for time and temperature, they all m
   
 ## Location on GitHub
 Can be found under `code/web` or `code/sensors`
+
+## `dataSheet.html` and `dataGetter.js`
+Right now supports only time + temperature. Possible additions would be rotation (x,y,z) and acceleration (x,y,z) or also the raspberry pi's internal temperature.
