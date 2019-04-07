@@ -17,4 +17,7 @@ Idk
 ### Starting up dataCollection.py
 use `/var/www/scripts/search.sh` to hunt down any leftover processes  
 also looks like `pgrep -f "sudo python3.4 data"` can be used to figure out if its running right now or if it crashed  
-
+  
+### Controlling `dataCollection.py`
+This program is started with the bash script `dataCollection.sh`.  
+`/var/www/scripts/dataCollection.sh` takes arguments `start` and `stop`
