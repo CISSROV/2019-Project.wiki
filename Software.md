@@ -14,6 +14,7 @@
   
 ### How to boot the ROV
 Idk 
-### ?
+### Starting up dataCollection.py
+use `/var/www/scripts/search.sh` to hunt down any leftover processes  
 
 
