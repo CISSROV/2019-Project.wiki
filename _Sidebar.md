@@ -10,5 +10,6 @@
  * [[Motor Control Protocol|Motor-Control-Protocol]]
  * [[Notes regarding Apache|Notes-regarding-Apache]]
  * [[Website Notes|Notes-regarding-the-website]]
+ * [[Web Sockets|WebSockets]]
  * cgi-bin
     * [[temperature.py|temperature.py]]
