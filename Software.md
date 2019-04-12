@@ -17,3 +17,8 @@ Location: `/var/www/scripts/dataCollection.sh`
 ## Location on the Pi
 `/var/www`  
 Note: `sensors` in the Pi is called `scripts` but otherwise the folder names are the same
+
+## IP addresses
+`192.168.1.2` Surface Pi  
+`192.168.1.3` Camera Pi  
+`192.168.1.4` Motor Pi  
