@@ -1,6 +1,5 @@
 # Startup
 1. start up server in new terminal window -> `python ~/server.py`
-
 2. start up client in new terminal window -> `python ~/hydrogenClient_surface.py`
 3. ssh into motor pi in new terminal window -> `ssh pi@192.168.1.4` password: raspberry
 4. start up client in ssh session -> `python ~/hydrogenClient_motor.py`
