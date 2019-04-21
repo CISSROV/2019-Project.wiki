@@ -10,6 +10,10 @@
 9. in a new tab go to `192.168.1.3/status.html`
 10. if `192.168.1.3/status.html` does not display `Status: Running`, then do step 6 again
 
+### Troubleshooting
+If steps 6 and 10 are a problem (i.e. the code is not running properly), check both the log files in `/var/log/MATE/` and `/var/www/scripts/nohub.out` for errors. Startup errors tend to show in nohub.out, while runtime errors show up in logs in `/var/log/MATE/`.  
+Note: On Camera Pi, the pins that the temperature probe used to use have been damaged so w1 has been configured to use another pin
+
 # Shutdown
 1. ssh into camera pi in new terminal window -> `ssh pi@192.168.1.3` password: raspberry
 2. stop data collection in ssh session -> `/var/www/scripts/dataCollection.sh stop`
