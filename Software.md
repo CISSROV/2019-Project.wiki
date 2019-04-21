@@ -1,7 +1,6 @@
 ![](https://imgs.xkcd.com/comics/new_bug_2x.png)
 # Software
 ### TO DO
-* Add graphs to data sheet?
 * Keep good notes and documentation
     
 ### How to boot the ROV
