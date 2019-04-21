@@ -6,6 +6,7 @@
   
   
 ### [[Software|Software]]
+ * [[Startup Checklist|Software-Startup-Checklist]]
  * [[motorControlWithTCP.py|Motor-Control-With-TCP]]  
  * [[Motor Control Protocol|Motor-Control-Protocol]]
  * [[Notes regarding Apache|Notes-regarding-Apache]]
