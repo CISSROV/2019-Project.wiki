@@ -1,8 +1,11 @@
 ![](https://imgs.xkcd.com/comics/new_bug_2x.png)
 # Software
-### TO DO
-* Keep good notes and documentation
-    
+### Motor Control Software
+Takes data from Xbox controllers and transfers it to motor pi. On motor pi the inputs are mixed into motor drive values which are written to the motors using pyfirmata.
+### Sensor Data Software
+Collects data from gyroscope and temperature probe on camera pi and makes it available to devices on the network using Web Sockets.
+### Web Server Software
+Apache server that serves pages that get the sensor data using Web Sockets connected to the sensor data software.
 ### How to boot the ROV
 [[Startup Checklist|Software-Startup-Checklist]]
 ### Starting up dataCollection.py
