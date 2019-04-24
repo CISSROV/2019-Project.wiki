@@ -1,9 +1,9 @@
 ![](https://imgs.xkcd.com/comics/troubleshooting_2x.png)
 # Troubleshooting
 Good luck
-Working on motor pi -> `ssh pi@192.168.1.4`
-Working on camera pi -> `ssh pi@192.168.1.3`
-Working on surface pi -> `ssh pi@192.168.1.2`
+ * Working on motor pi -> `ssh pi@192.168.1.4`
+ * Working on camera pi -> `ssh pi@192.168.1.3`
+ * Working on surface pi -> `ssh pi@192.168.1.2`
 
 ***
 
