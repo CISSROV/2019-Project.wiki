@@ -55,4 +55,8 @@ You have issues
     2. visit page `cgi-bin/getLog.py`
     3. If either show an error, then your on your own.
 
+***
 
+### Data shows on `dataSheet.html`, but many values are instead `Error`
+
+Every once a while an error will show up in the data normally, but if they are continuous, the wiring is probably broken.
