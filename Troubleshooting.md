@@ -30,3 +30,29 @@ For who knows why, `surface2020.py` must be run in a terminal window of the rasp
 ### `SyntaxError: invalid syntax` or `ModuleNotFoundError`
 
 The standard code used is for python3. Ensure that `python3 someFile.py` is used instead of `python someFile.py`, as that will run python 2.7.
+
+# Website Issues
+You have issues
+
+***
+
+### No new data / no data at all on `dataSheet.html`
+
+1. Don't use Chromium
+2. Wait 5-10 seconds
+3. Reload the page
+4. Check `status.html`. It should say `Status: Running`. If not, try:
+    1. ssh into camera pi -> `ssh pi@192.168.1.3`
+    2. run `/var/www/scripts/dataCollection.sh start`
+    3. check `status.html` and `dataSheet.html` again
+    4. Try step 4
+
+5. If on chrome -> right click -> inspect -> console  
+    1. If it says some error other than the likes of `Error in connection establishment: net::ERR_CONNECTION_REFUSED`, then the code has an error, RIP. 
+    2. If there are no errors except for the likes of `ERR_CONNECTION_REFUSED`, then try step 5.
+6. Check Logs
+    1. run `less /var/www/scripts/nohub.out`
+    2. visit page `cgi-bin/getLog.py`
+    3. If either show an error, then your on your own.
+
+
