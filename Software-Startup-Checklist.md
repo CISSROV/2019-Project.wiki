@@ -2,7 +2,7 @@
 1. start up server in new terminal window -> `python3 ~/server2020.py`
 2. start up surface client in new terminal window -> `python3 ~/surface2020.py`
 3. ssh into motor pi -> `ssh pi@192.168.1.4`
-3. start up motor client in the ssh session -> `~/motor2020.py`
+3. start up motor client in the ssh session -> `python3 ~/motor2020.py`
 4. ssh into camera pi in new terminal window -> `ssh pi@192.168.1.3` password: raspberry
 5. start up data collection in ssh session -> `/var/www/scripts/dataCollection.sh start`
 6. open a browser (not chromium)
