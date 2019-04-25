@@ -1,4 +1,3 @@
-![](https://imgs.xkcd.com/comics/troubleshooting_2x.png)
 # Troubleshooting
 Good luck
  * Working on motor pi -> `ssh pi@192.168.1.4`
