@@ -16,8 +16,8 @@ If that doesn't work, then find the line `PORT = 8008` at the top of `server2020
 
 ### `motor2020.py` or `surface2020.py` says `stopping factory` right after starting
 
-#### If 
-the output contains a line of the like `58 Connection was refused by other side: 111: Connection refused.`, where the number in front (58 here) is going up every couple of seconds, then the code is automatically trying to reconnect.
+#### If:
+If the output contains a line of the like `58 Connection was refused by other side: 111: Connection refused.`, where the number in front (58 here) is going up every couple of seconds, then the code is automatically trying to reconnect.
 
 #### Else:
 The code might not be able to connect to the server. Press `^C` (Control-C) and start the program again to try to reconnect. 
