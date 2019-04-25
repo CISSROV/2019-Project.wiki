@@ -69,3 +69,6 @@ Every once a while an error will show up in the data normally, but if they are c
 
 # Using backup SD cards
 The backup SD card's code may not be completely up to date
+
+# Hardware
+`test.py` can be used to test individual motors. Motor number is the pin number, and power level is from 30 to 150.
