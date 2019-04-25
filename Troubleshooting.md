@@ -17,7 +17,14 @@ If that doesn't work, then find the line `PORT = 8008` at the top of `server2020
 
 ### `motor2020.py` or `surface2020.py` says `stopping factory` right after starting
 
-The code might not be able to connect to `server2020.py`. Make sure `server2020.py` is up and running without errors on surface pi. Else check the ip address on `motor2020.py` on motor pi. The last line should read `webSocketClient.start('motor', process, ip="192.168.1.2")`, where `192.168.1.2` is the ip address of surface pi.  
+#### If 
+the output contains a line of the like `58 Connection was refused by other side: 111: Connection refused.`, where the number in front (58 here) is going up every couple of seconds, then the code is automatically trying to reconnect.
+
+#### Else:
+The code might not be able to connect to the server. Press `^C` (Control-C) and start the program again to try to reconnect. 
+
+#### In both cases:
+Make sure `server2020.py` is up and running without errors on surface pi. Else check the ip address on `motor2020.py` on motor pi. The last line should read `webSocketClient.start('motor', process, ip="192.168.1.2")`, where `192.168.1.2` is the ip address of surface pi.  
 
 ***
 
