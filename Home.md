@@ -5,6 +5,7 @@ Please write down notes and info about parts and electronics here as a reference
 ### MATE-ROV plan  
 Software
 * see [[Software|Software]]
+* [[Troubleshooting|Troubleshooting]]
 
 Hardware
 * Ask someone else
