@@ -32,3 +32,14 @@
 - Rubber bands
 - Valves
 - 5V Regulator
+
+## Box 2
+- Epoxy
+- Power Cord
+- USB Endoscope
+- Epoxied Sabertooth with Heat Sinks
+- Dremel Charge Station
+- Xbox Controller
+- Misc (long) bolts
+- TV power cable & HDMI cable
+- TV stand
