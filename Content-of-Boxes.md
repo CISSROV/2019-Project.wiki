@@ -26,4 +26,9 @@
 - Copper crimp connectors
 - Blue Robotics ESCs
 - Fuses & Fuse Holders
-- 
+- Box of Heat Shrink
+- Mini ROV motors & motor controllers
+- O-Rings
+- Rubber bands
+- Valves
+- 5V Regulator
