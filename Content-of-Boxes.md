@@ -1,9 +1,18 @@
 ## Box 1
 - 2x Arduino Mega
 - Arduino DC power jack
-- 2x Raspberry Pi
+- 3x Raspberry Pi
 - 2x Sabertooth
+- Sabertooth with heat sinks
 - Arduino
 - 4x Voltage Regulators
 - Jumper cables & Header pins
-- 
+- Misc Electronics & Gyro
+- Servos
+- Aligator Clips
+- Temperature Sensor
+- Through Connectors
+- Web Cam
+- Ethernet cable
+- Flexible ethernet cable
+- Raspberry Pi Power Supply
