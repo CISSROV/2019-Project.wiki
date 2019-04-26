@@ -9,10 +9,21 @@
 - Jumper cables & Header pins
 - Misc Electronics & Gyro
 - Servos
-- Aligator Clips
+- Alligator Clips
+- Alligator Jumper leads
 - Temperature Sensor
 - Through Connectors
 - Web Cam
 - Ethernet cable
 - Flexible ethernet cable
 - Raspberry Pi Power Supply
+- 2x USB to bend USB micro
+- Raspberry Pi Zero
+- Heat Shrink
+- Ethernet Jacks
+- ASUS Router 220V power supply
+- LEDs
+- Copper crimp connectors
+- Blue Robotics ESCs
+- Fuses & Fuse Holders
+- 
